@@ -1,0 +1,123 @@
+/* Импорт футуристичного шрифта */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(90deg, #0a0402, #2c1408);
+    color: #fce0c6;
+    font-family: 'Orbitron', sans-serif;
+    min-height: 100vh;
+}
+
+/* ====== Шапка ====== */
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #000000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 25px;
+    filter: brightness(1.5);
+}
+
+.logo-text {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #ff9130;
+}
+
+/* ====== Контент ====== */
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.title {
+    background: #332016;
+    color: #fcdcb7;
+    padding: 15px 60px;
+    border-radius: 10px;
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 60px;
+}
+
+/* ====== Карточки ====== */
+.pricing {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    background-color: #4b2815;
+    border-radius: 12px;
+    padding: 25px 35px;
+    width: 260px;
+    color: #e6c7b0;
+    box-shadow: 0 0 20px rgba(255, 165, 0, 0.15);
+    text-align: left;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px rgba(255, 180, 60, 0.3);
+}
+
+.card h2 {
+    font-size: 1.3rem;
+    color: #d8b9a1;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.card li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #f0d1b7;
+}
+
+.price {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* ====== Адаптив ====== */
+@media (max-width: 800px) {
+    .pricing {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    .title {
+        font-size: 1.8rem;
+        padding: 10px 40px;
+    }
+}
